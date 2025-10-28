@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --luxury-black: #0A0A0A;
+    --luxury-gold: #D4AF37;
+    --luxury-platinum: #E5E4E2;
+  }
+  
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .luxury-gradient {
+    background: linear-gradient(135deg, #0A0A0A 0%, #1a1a1a 100%);
+  }
+  
+  .luxury-text-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #F4E4C1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .luxury-border-gradient {
+    border-image: linear-gradient(135deg, #D4AF37 0%, #F4E4C1 100%) 1;
+  }
+}
